@@ -1,0 +1,4 @@
+.public-footer { background: #121e35; color: #d6e0f0; }
+.footer-inner { display: flex; align-items: center; gap: 16px 32px; flex-wrap: wrap; padding-block: 24px; }
+.public-footer .brand { color: white; }
+.public-footer .brand strong { color: #93baff; }

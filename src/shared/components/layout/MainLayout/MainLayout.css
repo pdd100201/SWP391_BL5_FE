@@ -1,0 +1,5 @@
+.site-container { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+
+@media (max-width: 620px) {
+  .site-container { width: calc(100% - 32px); }
+}

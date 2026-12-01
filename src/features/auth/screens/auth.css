@@ -1,0 +1,35 @@
+.auth-form { display: grid; gap: 16px; margin-top: 22px; text-align: left; }
+.auth-form label { font-size: 14px; font-weight: 650; }
+.field { display: grid; gap: 6px; }
+.field input {
+  min-width: 0;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: #17213a;
+}
+
+.password-field { display: flex; position: relative; }
+.password-field input { padding-right: 64px; }
+.password-field button {
+  position: absolute;
+  inset: 5px 5px 5px auto;
+  border: 0;
+  border-radius: 6px;
+  padding-inline: 10px;
+  background: transparent;
+  color: var(--primary-hover);
+  font-size: 14px;
+}
+.password-field button:hover { background: #f0f5ff; }
+
+.remember-option { display: flex; align-items: center; gap: 8px; width: fit-content; }
+.remember-option input { width: 17px; height: 17px; margin: 0; accent-color: var(--primary); }
+.auth-form > .primary-button { min-height: 46px; }
+.back-home { display: inline-block; margin-top: 20px; color: var(--primary-hover); font-size: 14px; }
+.back-home:hover { text-decoration: underline; }
+.preview-notice { padding: 10px 12px; border-radius: 8px; background: #edf5ff; color: #244683; font-size: 14px; }
+
+.logout-actions { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 24px; }

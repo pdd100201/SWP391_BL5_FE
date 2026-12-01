@@ -1,0 +1,35 @@
+.public-header { background: white; border-bottom: 1px solid #edf2f8; }
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px;
+  gap: 20px;
+  padding-block: 10px;
+}
+
+.public-header nav,
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.public-header nav { gap: 24px; }
+.public-header nav a { padding-block: 8px; }
+.public-header nav a[aria-current] { border-bottom: 2px solid var(--primary); color: var(--primary); }
+
+@media (max-width: 830px) {
+  .public-header nav { order: 1; flex-basis: 100%; }
+  .header-inner { flex-wrap: wrap; gap: 6px 16px; }
+}
+
+@media (max-width: 620px) {
+  .public-header nav { gap: 16px; }
+  .header-actions { gap: 6px; }
+  .header-actions a { min-height: 36px; padding: 6px 8px; font-size: 13px; }
+}
